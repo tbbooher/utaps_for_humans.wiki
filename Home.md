@@ -51,3 +51,8 @@ Viewstate holds properties you change in code, any data that you bind to a contr
 ViewState is by default serialized and passed across page PostBacks as a hidden form field, __VIEWSTATE, that is Base64 encoded so that it is not easily readable, but not encrypted. ViewState is by default tamper-proof, however, since a hash is applied based on machine key, although this is disabled by setting the enableViewStateMac property to false (see Listing 1). ViewState can be optionally encrypted, by setting up machineKey validation (see Listing 2), but this must be done at the machine level and it uses more resources so its not recommended.
 
 You can see all of this in https://github.com/tbbooher/utaps_for_humans/blob/master/out.txt
+
+# Ideas
+
+https://utapsima.afrc.af.mil/utaps-ima/Messages/confirm.htm is the url of the page that "signs in" that is so difficult.
+
