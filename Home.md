@@ -1,33 +1,33 @@
 # cURL approaches
 
 # page request
-
+```
 curl -L -c cookie.txt 'https://arowsr.afrc.af.mil/arows-r/member.do' -H 'Accept-Encoding: gzip, deflate, br' -H 'Accept-Language: en-US,en;q=0.9' -H 'Upgrade-Insecure-Requests: 1' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8' -H 'Referer: https://arowsr.afrc.af.mil/arows-r/login.do' -H 'Connection: keep-alive' -H 'Cache-Control: max-age=0' --compressed --insecure
-
+```
 # now login
-
+```
 curl -L -b cookie.txt 'https://arowsr.afrc.af.mil/arows-r/login.do' -H 'Origin: https://arowsr.afrc.af.mil' -H 'Accept-Encoding: gzip, deflate, br' -H 'Accept-Language: en-US,en;q=0.9' -H 'Upgrade-Insecure-Requests: 1' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36' -H 'Content-Type: application/x-www-form-urlencoded' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8' -H 'Cache-Control: max-age=0' -H 'Referer: https://arowsr.afrc.af.mil/arows-r/dod_consent.do?actionButton=OK' -H 'Connection: keep-alive' --data 'username=ssn&password=my_real_password&action=Login' --compressed --insecure
-
+```
 # go to member page
-
+```
 curl -L -b cookie.txt 'https://arowsr.afrc.af.mil/arows-r/member.do' -H 'Accept-Encoding: gzip, deflate, br' -H 'Accept-Language: en-US,en;q=0.9' -H 'Upgrade-Insecure-Requests: 1' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8' -H 'Referer: https://arowsr.afrc.af.mil/arows-r/login.do' -H 'Connection: keep-alive' -H 'Cache-Control: max-age=0' --compressed --insecure
-
+```
 # getting onto utaps . . . 
-
+```
 curl 'https://arowsr.afrc.af.mil/arows-r/utaps_login_confirmation.do' -H 'Accept-Encoding: gzip, deflate, br' -H 'Accept-Language: en-US,en;q=0.9' -H 'Upgrade-Insecure-Requests: 1' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8' -H 'Referer: https://arowsr.afrc.af.mil/arows-r/utaps.do' -H 'Cookie: afrcookie=serverP5; BIGipServerAROWS_PROD=!fjV8yJJ2yuZYH9FItD9jmmyiP48/h+YVt82bKhc4jL6tJoAQGN0BRfFqNKhLkylY5Obc3vbi+L7AiJk=; JSESSIONID=zQddCTCNWoE929pgFaVT0tcFblr-dnHvZzJpOuVobz0JIj2FE-xh!2056207820' -H 'Connection: keep-alive' --compressed --insecure
-
+```
 # utaps redirect
-
+```
 curl 'https://arowsr.afrc.af.mil/arows-r/utaps_redirect.do' -X POST -H 'Cookie: afrcookie=serverP5; BIGipServerAROWS_PROD=!fjV8yJJ2yuZYH9FItD9jmmyiP48/h+YVt82bKhc4jL6tJoAQGN0BRfFqNKhLkylY5Obc3vbi+L7AiJk=; JSESSIONID=zQddCTCNWoE929pgFaVT0tcFblr-dnHvZzJpOuVobz0JIj2FE-xh!2056207820' -H 'Origin: https://arowsr.afrc.af.mil' -H 'Accept-Encoding: gzip, deflate, br' -H 'Accept-Language: en-US,en;q=0.9' -H 'Upgrade-Insecure-Requests: 1' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36' -H 'Content-Type: application/x-www-form-urlencoded' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8' -H 'Cache-Control: max-age=0' -H 'Referer: https://arowsr.afrc.af.mil/arows-r/utaps_login_confirmation.do' -H 'Connection: keep-alive' -H 'Content-Length: 0' --compressed --insecure
-
+```
 # to utaps
-
+```
 curl 'https://arowsr.afrc.af.mil/arows-r/utaps_login_confirmation.do' -H 'Accept-Encoding: gzip, deflate, br' -H 'Accept-Language: en-US,en;q=0.9' -H 'Upgrade-Insecure-Requests: 1' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8' -H 'Referer: https://arowsr.afrc.af.mil/arows-r/utaps.do' -H 'Cookie: afrcookie=serverP5; BIGipServerAROWS_PROD=!fjV8yJJ2yuZYH9FItD9jmmyiP48/h+YVt82bKhc4jL6tJoAQGN0BRfFqNKhLkylY5Obc3vbi+L7AiJk=; JSESSIONID=zQddCTCNWoE929pgFaVT0tcFblr-dnHvZzJpOuVobz0JIj2FE-xh!2056207820' -H 'Connection: keep-alive' --compressed --insecure
-
+```
 # utaps main page
-
+```
 curl 'https://utapsima.afrc.af.mil/utaps-ima/home.aspx' -H 'Accept-Encoding: gzip, deflate, br' -H 'Accept-Language: en-US,en;q=0.9' -H 'Upgrade-Insecure-Requests: 1' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8' -H 'Cache-Control: max-age=0' -H 'Cookie: ASP.NET_SessionId=xsn2iydxhwob11qzy3s5utuf' -H 'Connection: keep-alive' --compressed --insecure
-
+```
 # Webdata
 ```
 __EVENTTARGET=ctl00$MainContent$ctl11$Calendar1
