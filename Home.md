@@ -44,3 +44,8 @@ MainContent$hidBuildIDT=true&ctl00$MainContent$hidRoleId=18
 
 ctl00$_IG_CSS_LINKS_=styles.css|~/styles/dhtmlwindow.css|~/styles/modal.css|~/Styles/ig_WebTab.css|Styles/Default/ig_datamenu.css|Styles/Default/ig_shared.css|
 ```
+# Assessment
+
+Viewstate holds properties you change in code, any data that you bind to a control in code, and any changes that occur as a result of user interactions that were triggered with a PostBack. An example of a user interaction is a user selecting a date or moving a month in the calendar, which triggers a PostBack that changes properties of the calendar to match the user’s request.
+
+ViewState is by default serialized and passed across page PostBacks as a hidden form field, __VIEWSTATE, that is Base64 encoded so that it is not easily readable, but not encrypted. ViewState is by default tamper-proof, however, since a hash is applied based on machine key, although this is disabled by setting the enableViewStateMac property to false (see Listing 1). ViewState can be optionally encrypted, by setting up machineKey validation (see Listing 2), but this must be done at the machine level and it uses more resources so its not recommended.
